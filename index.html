@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OnlyFitness - Your Path to Wellness</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo" onclick="showPage('home-page')">
+                    <i class="fas fa-dumbbell"></i>
+                    <div class="logo-text">Only<span>Fitness</span></div>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#" onclick="showPage('home-page')">Home</a></li>
+                    <li><a href="#" onclick="showPage('cards-page')">Topics</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home-page" class="page active">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Transform Your Life with Fitness</h1>
+                <p>Your journey to a healthier lifestyle starts here</p>
+                <div class="quote-container">
+                    <p class="quote">"The only bad workout is the one that didn't happen."</p>
+                    <p class="author">- Onlyfitness</p>
+                </div>
+                <a href="#" class="btn" onclick="showPage('cards-page')">Explore Fitness Topics</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="cards-page" class="page">
+        <div class="container">
+            <h2 class="page-title">Fitness & Wellness Topics</h2>
+            <p style="text-align: center; margin-bottom: 2rem;">Click on any topic to learn more about healthy living</p>
+             
+            <div class="cards-grid">
+                <div class="card" onclick="showTopic('balanced-diet')">
+                    <div class="card-icon">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Balanced Diet</h3>
+                        <p>Learn about proper nutrition and healthy eating habits for optimal wellness.</p>
+                    </div>
+                </div>
+                
+                <div class="card" onclick="showTopic('exercise')">
+                    <div class="card-icon blue">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Exercise</h3>
+                        <p>Discover the benefits of physical activity and how to incorporate it into your daily routine.</p>
+                    </div>
+                </div>
+                
+                <div class="card" onclick="showTopic('hydration')">
+                    <div class="card-icon">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Hydration</h3>
+                        <p>Understand the importance of water for your body and how to stay properly hydrated.</p>
+                    </div>
+                </div>
+                
+                <div class="card" onclick="showTopic('sleep')">
+                    <div class="card-icon blue">
+                        <i class="fas fa-bed"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Sleep</h3>
+                        <p>Learn why quality sleep is essential for recovery, health, and performance.</p>
+                    </div>
+                </div>
+                
+                <div class="card" onclick="showTopic('lifestyle')">
+                    <div class="card-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Lifestyle Tips</h3>
+                        <p>Simple daily habits that can significantly improve your overall wellness.</p>
+                    </div>
+                </div>
+                
+                <div class="card" onclick="showTopic('nutrition')">
+                    <div class="card-icon blue">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Nutrition</h3>
+                        <p>Essential information about macronutrients, micronutrients, and healthy eating.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="balanced-diet" class="page topic-page">
+        <div class="container">
+            <a href="#" class="back-btn" onclick="showPage('cards-page')"><i class="fas fa-arrow-left"></i> Back to Topics</a>
+             
+            <div class="topic-header">
+                <div class="topic-icon">
+                    <i class="fas fa-apple-alt"></i>
+                </div>
+                <h2 class="page-title">Balanced Diet</h2>
+                <p>Fuel your body with the right nutrients for optimal health and performance</p>
+            </div>
+             
+            <div class="topic-content">
+                <div class="tip-section">
+                    <h3><i class="fas fa-check-circle"></i> What is a Balanced Diet?</h3>
+                    <p>A balanced diet provides your body with the nutrients it needs to function correctly. It includes a variety of foods in the right proportions to maintain health, energy, and wellbeing.</p>
+                </div>
+                
+                <div class="tip-section">
+                    <h3><i class="fas fa-check-circle"></i> Key Components of a Balanced Diet</h3>
+                    <ul class="tip-list">
+                        <li><strong>Fruits and vegetables:</strong> Aim for at least 5 portions daily for vitamins, minerals, and fiber</li>
+                        <li><strong>Protein:</strong> Include lean meats, fish, eggs, beans, and legumes for muscle repair and growth</li>
+                        <li><strong>Carbohydrates:</strong> Choose whole grains like brown rice, oats, and whole wheat bread for energy</li>
+                        <li><strong>Dairy or alternatives:</strong> For calcium and other essential nutrients</li>
+                        <li><strong>Healthy fats:</strong> From sources like avocados, nuts, seeds, and olive oil</li>
+                    </ul>
+                </div>
+                
+                <div class="tip-section">
+                    <h3><i class="fas fa-check-circle"></i> Simple Guidelines</h3>
+                    <ul class="tip-list">
+                        <li>Eat a variety of foods from all food groups</li>
+                        <li>Control portion sizes to maintain a healthy weight</li>
+                        <li>Limit processed foods, sugar, and saturated fats</li>
+                        <li>Stay hydrated with water as your primary beverage</li>
+                        <li>Plan meals ahead to make healthier choices</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="exercise" class="page topic-page">
+        <div class="container">
+            <a href="#" class="back-btn" onclick="showPage('cards-page')"><i class="fas fa-arrow-left"></i> Back to Topics</a>
+             
+            <div class="topic-header">
+                <div class="topic-icon">
+                    <i class="fas fa-running"></i>
+                </div>
+                <h2 class="page-title">Exercise</h2>
+                <p>Move your body, improve your health, and boost your mood</p>
+            </div>
+             
+            <div class="topic-content">
+                <div class="tip-section">
+                    <h3><i class="fas fa-check-circle"></i> Benefits of Regular Exercise</h3>
+                    <p>Physical activity is crucial for maintaining physical and mental health. Regular exercise can help prevent chronic diseases, improve mood, boost energy, and promote better sleep.</p>
+                </div>
+                
+                <div class="tip-section">
+                    <h3><i class="fas fa-check-circle"></i> Types of Exercise</h3>
+                    <ul class="tip-list">
+                        <li><strong>Aerobic exercise:</strong> Walking, running, swimming, cycling to improve cardiovascular health</li>
+                        <li><strong>Strength training:</strong> Weight lifting, resistance bands to build muscle and bone strength</li>
+                        <li><strong>Flexibility exercises:</strong> Stretching, yoga to improve range of motion and prevent injuries</li>
+                        <li><strong>Balance exercises:</strong> Tai chi, balance drills to prevent falls, especially important as we age</li>
+                    </ul>
+                </div>
+                
+                <div class="tip-section">
+                    <h3><i class="fas fa-check-circle"></i> Getting Started</h3>
+                    <ul class="tip-list">
+                        <li>Aim for at least 150 minutes of moderate aerobic activity per week</li>
+                        <li>Include strength training exercises at least twice a week</li>
+                        <li>Start slowly and gradually increase intensity and duration</li>
+                        <li>Find activities you enjoy to maintain consistency</li>
+                        <li>Listen to your body and rest when needed</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="hydration" class="page topic-page">
+        <div class="container">
+            <a href="#" class="back-btn" onclick="showPage('cards-page')"><i class="fas fa-arrow-left"></i> Back to Topics</a>
+             
+            <div class="topic-header">
+                <div class="topic-icon">
+                    <i class="fas fa-tint"></i>
+                </div>
+                <h2 class="page-title">Hydration</h2>
+                <p>Water is essential for every function in your body</p>
+            </div>
+             
+            <div class="topic-content">
+                <div class="tip-section">
+                    <h3><i class="fas fa-check-circle"></i> Why Hydration Matters</h3>
+                    <p>Water makes up about 60% of your body weight and is involved in many important functions, including regulating body temperature, lubricating joints, and transporting nutrients.</p>
+                </div>
+                
+                <div class="tip-section">
+                    <h3><i class="fas fa-check-circle"></i> Signs of Dehydration</h3>
+                    <ul class="tip-list">
+                        <li>Thirst and dry mouth</li>
+                        <li>Fatigue or dizziness</li>
+                        <li>Dark-colored urine</li>
+                        <li>Headaches</li>
+                        <li>Dry skin</li>
+                    </ul>
+                </div>
+                
+                <div class="tip-section">
+                    <h3><i class="fas fa-check-circle"></i> Hydration Tips</h3>
+                    <ul class="tip-list">
+                        <li>Drink at least 8 glasses (2 liters) of water daily</li>
+                        <li>Carry a reusable water bottle with you</li>
+                        <li>Drink water before, during, and after exercise</li>
+                        <li>Eat water-rich foods like fruits and vegetables</li>
+                        <li>Limit sugary drinks and excessive caffeine</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sleep" class="page topic-page">
+        <div class="container">
+            <a href="#" class="back-btn" onclick="showPage('cards-page')"><i class="fas fa-arrow-left"></i> Back to Topics</a>
+             
+            <div class="topic-header">
+                <div class="topic-icon">
+                    <i class="fas fa-bed"></i>
+                </div>
+                <h2 class="page-title">Sleep</h2>
+                <p>Quality rest is as important as diet and exercise for your health</p>
+            </div>
+             
+            <div class="topic-content">
+                <div class="tip-section">
+                    <h3><i class="fas fa-check-circle"></i> The Importance of Sleep</h3>
+                    <p>Sleep plays a vital role in good health and well-being throughout your life. Getting enough quality sleep can help protect your mental health, physical health, quality of life, and safety.</p>
+                </div>
+                
+                <div class="tip-section">
+                    <h3><i class="fas fa-check-circle"></i> Benefits of Quality Sleep</h3>
+                    <ul class="tip-list">
+                        <li>Improves memory and concentration</li>
+                        <li>Supports immune function</li>
+                        <li>Helps regulate mood and reduce stress</li>
+                        <li>Promotes physical recovery and muscle repair</li>
+                        <li>Maintains healthy hormone balance</li>
+                    </ul>
+                </div>
+                
+                <div class="tip-section">
+                    <h3><i class="fas fa-check-circle"></i> Tips for Better Sleep</h3>
+                    <ul class="tip-list">
+                        <li>Aim for 7-9 hours of sleep per night</li>
+                        <li>Maintain a consistent sleep schedule, even on weekends</li>
+                        <li>Create a relaxing bedtime routine</li>
+                        <li>Keep your bedroom cool, dark, and quiet</li>
+                        <li>Avoid screens and bright lights before bedtime</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="lifestyle" class="page topic-page">
+        <div class="container">
+            <a href="#" class="back-btn" onclick="showPage('cards-page')"><i class="fas fa-arrow-left"></i> Back to Topics</a>
+             
+            <div class="topic-header">
+                <div class="topic-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h2 class="page-title">Lifestyle Tips</h2>
+                <p>Small changes can lead to big improvements in your overall wellness</p>
+            </div>
+             
+            <div class="topic-content">
+                <div class="tip-section">
+                    <h3><i class="fas fa-check-circle"></i> Daily Wellness Habits</h3>
+                    <p>Incorporating simple healthy habits into your daily routine can significantly improve your physical and mental wellbeing over time.</p>
+                </div>
+                
+                <div class="tip-section">
+                    <h3><i class="fas fa-check-circle"></i> Simple Changes for Better Health</h3>
+                    <ul class="tip-list">
+                        <li><strong>Start your day with a healthy breakfast:</strong> Fuel your body for the day ahead</li>
+                        <li><strong>Take active breaks:</strong> Stand up and stretch every hour if you have a sedentary job</li>
+                        <li><strong>Practice mindfulness:</strong> Take a few minutes each day for deep breathing or meditation</li>
+                        <li><strong>Connect with others:</strong> Social connections are important for mental health</li>
+                        <li><strong>Get outside:</strong> Spend time in nature to reduce stress and boost mood</li>
+                    </ul>
+                </div>
+                
+                <div class="tip-section">
+                    <h3><i class="fas fa-check-circle"></i> Long-Term Wellness Strategies</h3>
+                    <ul class="tip-list">
+                        <li>Set realistic health goals and track your progress</li>
+                        <li>Find physical activities you enjoy and will stick with</li>
+                        <li>Practice stress management techniques regularly</li>
+                        <li>Schedule regular health check-ups</li>
+                        <li>Be patient with yourself - lasting change takes time</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="nutrition" class="page topic-page">
+        <div class="container">
+            <a href="#" class="back-btn" onclick="showPage('cards-page')"><i class="fas fa-arrow-left"></i> Back to Topics</a>
+             
+            <div class="topic-header">
+                <div class="topic-icon">
+                    <i class="fas fa-utensils"></i>
+                </div>
+                <h2 class="page-title">Nutrition</h2>
+                <p>Understanding the building blocks of a healthy diet</p>
+            </div>
+             
+            <div class="topic-content">
+                <div class="tip-section">
+                    <h3><i class="fas fa-check-circle"></i> Macronutrients</h3>
+                    <p>These are nutrients your body needs in larger amounts to create energy and maintain bodily functions.</p>
+                    <ul class="tip-list">
+                        <li><strong>Carbohydrates:</strong> Your body's main source of energy (grains, fruits, vegetables)</li>
+                        <li><strong>Proteins:</strong> Essential for building and repairing tissues (meat, fish, eggs, legumes)</li>
+                        <li><strong>Fats:</strong> Important for energy, hormone production, and nutrient absorption (oils, nuts, avocados)</li>
+                    </ul>
+                </div>
+                
+                <div class="tip-section">
+                    <h3><i class="fas fa-check-circle"></i> Micronutrients</h3>
+                    <p>These are vitamins and minerals needed in smaller quantities but essential for various bodily functions.</p>
+                    <ul class="tip-list">
+                        <li><strong>Vitamins:</strong> Organic compounds crucial for metabolism, immunity, and other functions</li>
+                        <li><strong>Minerals:</strong> Inorganic elements important for bone health, fluid balance, and more</li>
+                        <li>Eat a variety of colorful fruits and vegetables to get a wide range of micronutrients</li>
+                    </ul>
+                </div>
+                
+                <div class="tip-section">
+                    <h3><i class="fas fa-check-circle"></i> Healthy Eating Principles</h3>
+                    <ul class="tip-list">
+                        <li>Focus on whole, minimally processed foods</li>
+                        <li>Include a variety of foods in your diet</li>
+                        <li>Pay attention to portion sizes</li>
+                        <li>Limit added sugars and sodium</li>
+                        <li>Read nutrition labels to make informed choices</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About OnlyFitness</h3>
+                    <p>Your trusted source for general fitness, nutrition, and wellness information to support a healthy lifestyle.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Disclaimer</h3>
+                    <p>This website provides general educational information only. Consult healthcare professionals for personalized advice.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 OnlyFitness. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
